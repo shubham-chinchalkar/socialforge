@@ -1981,7 +1981,7 @@ Honest position from v1.8.5 onwards: **Claude Code (CLI + IDE extensions) + Anth
 
 ## [1.8.2] - 2026-05-25
 
-**Model curator + correctness sweep.** Adds shared model-selection infrastructure used across the Neelverse Marketing Suite, eliminates several hardcoded deprecated model ids, and fixes URLs / slash refs.
+**Model curator + correctness sweep.** Adds shared model-selection infrastructure used across the companion Marketing Suite, eliminates several hardcoded deprecated model ids, and fixes URLs / slash refs.
 
 ### Added
 
@@ -2012,22 +2012,22 @@ Honest position from v1.8.5 onwards: **Claude Code (CLI + IDE extensions) + Anth
 
 ### Added
 
-- **`CODE_OF_CONDUCT.md`** (Contributor Covenant v2.1, adapted for the Neelverse Marketing Suite scope)
+- **`CODE_OF_CONDUCT.md`** (Contributor Covenant v2.1, adapted for the companion Marketing Suite scope)
 - **`SECURITY.md`** with supported-versions table (1.8.x ✅, 1.7.x ⚠️, < 1.7 ❌), private-vulnerability-reporting flow via GitHub Private Security Advisories, coordinated-disclosure timeline, operator hardening recommendations
 - **`.github/PULL_REQUEST_TEMPLATE.md`** — 5-platform coverage checklist, version-bump-in-all-sibling-manifests reminder
 - **`.github/ISSUE_TEMPLATE/`** with `bug_report.md` and `feature_request.md`
 - **Star History chart** in README — visual social proof via star-history.com
 - **"5 coding-agent surfaces" install matrix** at top of README
-- **"About the maintainer" section** with indranil.in, linkedin.com/in/askneelnow, @askneelnow, other Neelverse plugins, Discussions, Issues, Security
+- **"About the maintainer" section** with the maintainer's profile, the maintainer's profile, the maintainer's handle, other companion-suite plugins, Discussions, Issues, Security
 - **"Contributing" section** in README references CoC + PR template + SECURITY.md explicitly
 - **⭐ Star CTAs** at hero, maintainer section, and footer
 
 ### Changed
 
 - **Hero rewritten** — leads with "Open-source agency-grade social media production engine" positioning, badges row (version 1.8.1, license, stars, forks, issues, last-commit, Cowork-compatible, EU AI Act Article 50 ready, 5 platforms), install command at top
-- **plugin.json description** rewritten to be 1700+ chars covering the four creative modes, Vertex AI Nano Banana Pro + WaveSpeed Kling v3.0 Pro stack, 5-platform install matrix, May 2026 channel pack, indranil.in attribution
-- **plugin.json keywords expanded 17 → 47** for Claude marketplace + Codex/Cursor/Copilot directory search. Added: `social-media-automation`, `social-media-marketing`, `content-production`, `ai-image`, `ai-video`, `vertex-ai`, `nano-banana-pro`, `kling-v3`, `wavespeed`, `veo-3`, `runway-gen-4`, `carousel-generator`, `brand-guidelines`, `agency-operations`, `marketing-automation`, `marketing-plugin`, `ai-marketing`, `synthid`, `article-50`, `deepfake-disclosure`, `instagram`, `tiktok`, `linkedin`, `threads`, `claude-code-plugin`, `claude-skills`, `agent-skills`, `openai-codex`, `cursor-plugin`, `github-copilot`, `antigravity`, `mcp`, `neelverse`.
-- **Neelverse Marketing Suite table** corrected: DMP "149 skills" → "150 skills"; ContentForge description expanded to mention fact-checker + humanizer + C2PA `.docx` signing
+- **plugin.json description** rewritten to be 1700+ chars covering the four creative modes, Vertex AI Nano Banana Pro + WaveSpeed Kling v3.0 Pro stack, 5-platform install matrix, May 2026 channel pack, the maintainer's profile attribution
+- **plugin.json keywords expanded 17 → 47** for Claude marketplace + Codex/Cursor/Copilot directory search. Added: `social-media-automation`, `social-media-marketing`, `content-production`, `ai-image`, `ai-video`, `vertex-ai`, `nano-banana-pro`, `kling-v3`, `wavespeed`, `veo-3`, `runway-gen-4`, `carousel-generator`, `brand-guidelines`, `agency-operations`, `marketing-automation`, `marketing-plugin`, `ai-marketing`, `synthid`, `article-50`, `deepfake-disclosure`, `instagram`, `tiktok`, `linkedin`, `threads`, `claude-code-plugin`, `claude-skills`, `agent-skills`, `openai-codex`, `cursor-plugin`, `github-copilot`, `antigravity`, `mcp`, `marketing-suite`.
+- **companion Marketing Suite table** corrected: DMP "149 skills" → "150 skills"; ContentForge description expanded to mention fact-checker + humanizer + C2PA `.docx` signing
 
 ### Fixed
 
@@ -2109,7 +2109,7 @@ Self-contained C2PA signing — SF does NOT depend on `digital-marketing-pro` be
 
 #### `/socialforge:c2pa-sign` skill (NEW)
 
-`skills/c2pa-sign/SKILL.md` — usage examples, AI claim values, signing-cert guidance (CAI-recognized authority for prod, auto-generated 90-day self-signed cert for dev), Neelverse Suite integration.
+`skills/c2pa-sign/SKILL.md` — usage examples, AI claim values, signing-cert guidance (CAI-recognized authority for prod, auto-generated 90-day self-signed cert for dev), companion-suite Suite integration.
 
 #### `scripts/generate_image.py` (MODIFIED)
 

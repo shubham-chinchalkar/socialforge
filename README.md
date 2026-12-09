@@ -7,7 +7,7 @@ Run `/socialforge:new-month` → `/socialforge:generate-all` → `/socialforge:r
 Open-source agency-grade social media production engine — **21 skills · 18 commands · 5 agents · 31 scripts · an opt-in catalog of 12 HTTP connectors (zero auto-connected) · 0 global hooks**. AI image (Vertex AI) and AI video (WaveSpeed), with models resolved live rather than hardcoded, and human-in-the-loop review galleries. Built for agencies and in-house teams running monthly content calendars. Installs on **Claude Code** (CLI + IDE), **Anthropic Cowork**, **OpenAI Codex**, **Cursor 2.5+**, **GitHub Copilot CLI**, **Google Antigravity 2.0**, **Hermes Agent**, **OpenClaw**, and **Grok** + 35+ Agent Skills platforms. Maintained by Schinchu; originally created by Indranil Banerjee (see Credits).
 
 [![Version](https://img.shields.io/badge/version-1.33.0-blue.svg)](CHANGELOG.md)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/Schinchu/socialforge?style=flat&logo=github&color=yellow)](https://github.com/Schinchu/socialforge/stargazers)
 [![Tests](https://img.shields.io/badge/tests-924%2F924%20passing-brightgreen.svg)](tests/)
 [![Platforms](https://img.shields.io/badge/platforms-9%20native%20%2B%2035%20Agent%20Skills-success.svg)](#supported-surfaces-v1330)
@@ -60,7 +60,7 @@ Install, run the one-time setup, then ask in plain words. Each of these kinds of
 
 ### What it costs
 
-- **The plugin is free** (MIT-licensed).
+- **The plugin is free** (AGPL-3.0-licensed).
 - **Model usage (tokens).** On a subscription (Claude Pro, Max, Team or Enterprise in Claude Code or Cowork; a ChatGPT plan in Codex; a Cursor or Copilot plan; the same goes for other hosts' plans) the tokens count against your plan's usage limits instead of being billed per token; check your plan for any optional extra-usage billing. Only pay-as-you-go API-key users pay per token. Context (the skill listing, a skill's instructions, the images it reads) uses context window and usage allowance for everyone, and money only for API users.
 - **Image and video generation is billed by the provider you connect with your own key** (Vertex AI, WaveSpeed, HiggsField), whatever Claude, ChatGPT or Cursor plan you are on. That is what the price quote before "go" is for: it shows each paid item's live price, its source and its age before anything is generated.
 
@@ -316,7 +316,7 @@ Older releases are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Credits
 
-Socialforge is an MIT-licensed open-source project maintained by [@Schinchu](https://github.com/Schinchu), based on the original work of Indranil Banerjee (the original copyright notice is kept in the repository).
+Socialforge is an AGPL-3.0-licensed open-source project maintained by [@Schinchu](https://github.com/Schinchu), based on the original work of Indranil Banerjee (the original copyright notice is kept in the repository).
 
 - 💬 **Discussions:** [GitHub Discussions](https://github.com/Schinchu/socialforge/discussions)
 - 🐛 **Bug reports:** [GitHub Issues](https://github.com/Schinchu/socialforge/issues)
@@ -353,8 +353,8 @@ Each project is fully standalone and keeps its own brand setup. Install any of t
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Free to use commercially.
+AGPL-3.0 — see [LICENSE](LICENSE). Free to use commercially under the AGPL terms: if you run a modified version as a network service, you must offer its source to its users.
 
 ---
 
-<sub>Made with care by [Schinchu](https://github.com/Schinchu) · MIT-licensed · [⭐ Star the repo](https://github.com/Schinchu/socialforge) if it helps you</sub>
+<sub>Made with care by [Schinchu](https://github.com/Schinchu) · AGPL-3.0-licensed · [⭐ Star the repo](https://github.com/Schinchu/socialforge) if it helps you</sub>
