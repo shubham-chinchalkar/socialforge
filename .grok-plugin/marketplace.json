@@ -1,0 +1,29 @@
+{
+  "name": "socialforge",
+  "owner": {
+    "name": "Schinchu",
+    "url": "https://github.com/Schinchu"
+  },
+  "description": "Marketplace source for the SocialForge social media engine plugin",
+  "plugins": [
+    {
+      "name": "socialforge",
+      "description": "Open-source social media engine — 21 skills, asset-first compositing, AI image+video, 9-platform copy adaptation. Runs on Claude Code, Codex, Cursor, Antigravity.",
+      "version": "1.33.0",
+      "category": "marketing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Schinchu/socialforge.git"
+      },
+      "homepage": "https://github.com/Schinchu/socialforge",
+      "keywords": [
+        "social-media",
+        "content-calendar",
+        "carousel",
+        "ai-image",
+        "ai-video",
+        "socialforge"
+      ]
+    }
+  ]
+}

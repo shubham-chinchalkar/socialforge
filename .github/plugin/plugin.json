@@ -1,0 +1,33 @@
+{
+  "name": "socialforge",
+  "description": "Open-source social media engine — 21 skills, asset-first compositing, AI image+video, 9-platform copy adaptation. Runs on Claude Code, Codex, Cursor, Antigravity.",
+  "version": "1.33.0",
+  "author": {
+    "name": "Schinchu",
+    "url": "https://github.com/Schinchu"
+  },
+  "homepage": "https://github.com/Schinchu/socialforge",
+  "repository": "https://github.com/Schinchu/socialforge",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "content-calendar",
+    "image-generation",
+    "video-generation",
+    "vertex-ai",
+    "nano-banana-pro",
+    "kling-v3",
+    "c2pa",
+    "eu-ai-act",
+    "agent-skills"
+  ],
+  "category": "productivity",
+  "tags": [
+    "social-media",
+    "content",
+    "ai-image",
+    "ai-video",
+    "carousel"
+  ],
+  "skills": "../../skills/"
+}
