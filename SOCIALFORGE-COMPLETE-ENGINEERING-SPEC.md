@@ -17,7 +17,7 @@
 
 **Spec Version:** 1.0.0 (historical — shipped release is 1.13.1)
 **Target Runtime:** Claude Code (CLI + IDE extensions), Anthropic Cowork
-**Author:** Neel (Indranil Banerjee)
+**Author:** Schinchu (original design by Indranil Banerjee)
 **Date:** March 2026
 
 ---
@@ -154,7 +154,7 @@ This single capability transforms the plugin from "AI generates random images wi
   "description": "Agency-grade social media calendar automation with asset-first compositing. Takes monthly content calendars, matches brand assets, generates AI-composed creative, renders carousels, adapts copy per platform, produces review galleries and delivery documents. Supports multiple brands, async approval workflows, and scheduled automation. Use this plugin for any social media content production, calendar automation, brand asset management, post generation, carousel creation, or social media workflow task.",
   "version": "1.0.0",
   "author": {
-    "name": "Indranil Banerjee",
+    "name": "Schinchu",
     "url": "https://github.com/Schinchu"
   },
   "keywords": [
