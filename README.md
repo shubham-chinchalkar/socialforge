@@ -4,11 +4,11 @@
 
 Run `/socialforge:new-month` → `/socialforge:generate-all` → `/socialforge:review`. Asset-first compositing keeps brand photos pixel-faithful while AI generates the scene around them. Per-platform copy adaptation handles Instagram + TikTok + LinkedIn + Threads + X + Facebook + YouTube Shorts in one pass. C2PA signing happens before review. No more "AI enhanced our logo into something else" disasters.
 
-Open-source agency-grade social media production engine — **21 skills · 18 commands · 5 agents · 31 scripts · an opt-in catalog of 12 HTTP connectors (zero auto-connected) · 0 global hooks**. AI image (Vertex AI) and AI video (WaveSpeed), with models resolved live rather than hardcoded, and human-in-the-loop review galleries. Built for agencies and in-house teams running monthly content calendars. Installs on **Claude Code** (CLI + IDE), **Anthropic Cowork**, **OpenAI Codex**, **Cursor 2.5+**, **GitHub Copilot CLI**, **Google Antigravity 2.0**, **Hermes Agent**, **OpenClaw**, and **Grok** + 35+ Agent Skills platforms. Maintained by Schinchu; originally created by Indranil Banerjee (see Credits).
+Open-source agency-grade social media production engine — **21 skills · 18 commands · 5 agents · 31 scripts · an opt-in catalog of 12 HTTP connectors (zero auto-connected) · 0 global hooks**. AI image (Vertex AI) and AI video (WaveSpeed), with models resolved live rather than hardcoded, and human-in-the-loop review galleries. Built for agencies and in-house teams running monthly content calendars. Installs on **Claude Code** (CLI + IDE), **Anthropic Cowork**, **OpenAI Codex**, **Cursor 2.5+**, **GitHub Copilot CLI**, **Google Antigravity 2.0**, **Hermes Agent**, **OpenClaw**, and **Grok** + 35+ Agent Skills platforms. Maintained by shubham-chinchalkar; originally created by Indranil Banerjee (see Credits).
 
 [![Version](https://img.shields.io/badge/version-1.33.0-blue.svg)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/Schinchu/socialforge?style=flat&logo=github&color=yellow)](https://github.com/Schinchu/socialforge/stargazers)
+[![Stars](https://img.shields.io/github/stars/shubham-chinchalkar/socialforge?style=flat&logo=github&color=yellow)](https://github.com/shubham-chinchalkar/socialforge/stargazers)
 [![Tests](https://img.shields.io/badge/tests-924%2F924%20passing-brightgreen.svg)](tests/)
 [![Platforms](https://img.shields.io/badge/platforms-9%20native%20%2B%2035%20Agent%20Skills-success.svg)](#supported-surfaces-v1330)
 [![EU AI Act](https://img.shields.io/badge/EU%20AI%20Act-Article%2050%20ready-darkred.svg)](references/c2pa-production-cert.md)
@@ -18,23 +18,23 @@ Open-source agency-grade social media production engine — **21 skills · 18 co
 
 ```bash
 # Install in Claude Code 2.1.292 or newer (one command, run in your terminal):
-claude plugin install socialforge --marketplace Schinchu/digital-marketing-pro
+claude plugin install socialforge --marketplace shubham-chinchalkar/digital-marketing-pro
 
 # Older Claude Code, or inside a session:
-/plugin marketplace add Schinchu/digital-marketing-pro
+/plugin marketplace add shubham-chinchalkar/digital-marketing-pro
 /plugin install socialforge@schinchu-plugins
 
 # Install on Hermes Agent (Nous Research):
-hermes plugins install Schinchu/socialforge
+hermes plugins install shubham-chinchalkar/socialforge
 
 # Install on OpenClaw:
-openclaw plugins install git:github.com/Schinchu/socialforge
+openclaw plugins install git:github.com/shubham-chinchalkar/socialforge
 
 # Install on Grok (xAI Build CLI):
-grok plugin install Schinchu/socialforge
+grok plugin install shubham-chinchalkar/socialforge
 ```
 
-> If SocialForge saves your team time, [give it a star ⭐](https://github.com/Schinchu/socialforge/stargazers) — it's the single thing that helps other agencies find it.
+> If SocialForge saves your team time, [give it a star ⭐](https://github.com/shubham-chinchalkar/socialforge/stargazers) — it's the single thing that helps other agencies find it.
 
 ## Try this first
 
@@ -81,17 +81,17 @@ The amber steps are yours: nothing is spent before the quote is approved, and no
 1. **Install.** In Claude Code 2.1.292 or newer, one command in your terminal:
 
    ```
-   claude plugin install socialforge --marketplace Schinchu/digital-marketing-pro
+   claude plugin install socialforge --marketplace shubham-chinchalkar/digital-marketing-pro
    ```
 
    On an older version, or inside a session:
 
    ```
-   /plugin marketplace add Schinchu/digital-marketing-pro
+   /plugin marketplace add shubham-chinchalkar/digital-marketing-pro
    /plugin install socialforge@schinchu-plugins
    ```
 
-   In Cowork, use the Plugins panel instead (Add marketplace, paste `Schinchu/digital-marketing-pro`, Install SocialForge); `/plugin` commands work only in Claude Code. Other hosts are under [Supported surfaces](#supported-surfaces-v1330).
+   In Cowork, use the Plugins panel instead (Add marketplace, paste `shubham-chinchalkar/digital-marketing-pro`, Install SocialForge); `/plugin` commands work only in Claude Code. Other hosts are under [Supported surfaces](#supported-surfaces-v1330).
 
    **Keep it on only in the folders that need it.** Claude Code loads an installed plugin in every session. To have SocialForge only where you do that work, switch it off for your user, then on for each folder that needs it:
 
@@ -143,18 +143,18 @@ Product photos, headshots, screenshots — these are the brand’s real visual i
 | Platform | Install command | Manifest path | Status |
 |---|---|---|---|
 | **Claude Code** CLI + IDE extensions | `/plugin install socialforge@schinchu-plugins` | `.claude-plugin/plugin.json` | Full support (canonical) |
-| **Anthropic Cowork** | Plugins UI → Add marketplace → `Schinchu/digital-marketing-pro` → Install SocialForge | same `.claude-plugin/` files | Full support — no `/plugin` slash commands in Cowork (UI-only) |
-| **OpenAI Codex** CLI + IDE + App | `codex plugin marketplace add Schinchu/digital-marketing-pro` then `codex plugin add socialforge@schinchu-plugins` | `.codex-plugin/plugin.json` (published OpenAI schema) | Full skills + MCP support |
-| **Cursor 2.5+** | In any Cursor Agent chat: `/add-plugin socialforge@https://github.com/Schinchu/socialforge` | `.cursor-plugin/plugin.json` (verified Cursor 2.5+ JSON Schema) | Full skills + agents + commands support |
-| **GitHub Copilot CLI** | `copilot plugin marketplace add Schinchu/digital-marketing-pro` then `copilot plugin install socialforge@schinchu-plugins` | `.github/plugin/plugin.json` (Copilot also recognizes `.claude-plugin/plugin.json` as fallback) | Full skills + MCP support |
-| **Google Antigravity 2.0** CLI + IDE | `agy plugin install https://github.com/Schinchu/socialforge` | `gemini-extension.json` (at repo root, per Google's reference pattern) | Full skills + hooks support |
-| **Hermes Agent** (Nous Research) — Desktop + CLI on macOS / Windows / Linux | `hermes plugins install Schinchu/socialforge` | `plugin.yaml` + `__init__.py` at repo root (Hermes native spec) | Native plugin — adapter walks `skills/` at register time and exposes all 21 skills via `ctx.register_skill()`. Targets Hermes Desktop v0.15.2+ (public preview June 2 2026). |
-| **OpenClaw** (formerly Clawdbot / Moltbot) | `openclaw plugins install git:github.com/Schinchu/socialforge` | `openclaw.plugin.json` at repo root (also auto-detects `.claude-plugin/plugin.json` as Claude-compatible bundle) | Native plugin via `openclaw.plugin.json`; `skills` field points at `./skills`. |
-| **Grok** (xAI Build CLI) | `grok plugin install Schinchu/socialforge` — or `grok plugin marketplace add Schinchu/digital-marketing-pro` then `grok plugin install socialforge` (append `--trust` to skip the install confirmation) | `.grok-plugin/plugin.json` + `.grok-plugin/marketplace.json` ([Grok Build](https://docs.x.ai/build/features/skills-plugins-marketplaces) also reads the Claude Code manifests for compatibility; the native pair is the first-class lane) | Full skills support |
+| **Anthropic Cowork** | Plugins UI → Add marketplace → `shubham-chinchalkar/digital-marketing-pro` → Install SocialForge | same `.claude-plugin/` files | Full support — no `/plugin` slash commands in Cowork (UI-only) |
+| **OpenAI Codex** CLI + IDE + App | `codex plugin marketplace add shubham-chinchalkar/digital-marketing-pro` then `codex plugin add socialforge@schinchu-plugins` | `.codex-plugin/plugin.json` (published OpenAI schema) | Full skills + MCP support |
+| **Cursor 2.5+** | In any Cursor Agent chat: `/add-plugin socialforge@https://github.com/shubham-chinchalkar/socialforge` | `.cursor-plugin/plugin.json` (verified Cursor 2.5+ JSON Schema) | Full skills + agents + commands support |
+| **GitHub Copilot CLI** | `copilot plugin marketplace add shubham-chinchalkar/digital-marketing-pro` then `copilot plugin install socialforge@schinchu-plugins` | `.github/plugin/plugin.json` (Copilot also recognizes `.claude-plugin/plugin.json` as fallback) | Full skills + MCP support |
+| **Google Antigravity 2.0** CLI + IDE | `agy plugin install https://github.com/shubham-chinchalkar/socialforge` | `gemini-extension.json` (at repo root, per Google's reference pattern) | Full skills + hooks support |
+| **Hermes Agent** (Nous Research) — Desktop + CLI on macOS / Windows / Linux | `hermes plugins install shubham-chinchalkar/socialforge` | `plugin.yaml` + `__init__.py` at repo root (Hermes native spec) | Native plugin — adapter walks `skills/` at register time and exposes all 21 skills via `ctx.register_skill()`. Targets Hermes Desktop v0.15.2+ (public preview June 2 2026). |
+| **OpenClaw** (formerly Clawdbot / Moltbot) | `openclaw plugins install git:github.com/shubham-chinchalkar/socialforge` | `openclaw.plugin.json` at repo root (also auto-detects `.claude-plugin/plugin.json` as Claude-compatible bundle) | Native plugin via `openclaw.plugin.json`; `skills` field points at `./skills`. |
+| **Grok** (xAI Build CLI) | `grok plugin install shubham-chinchalkar/socialforge` — or `grok plugin marketplace add shubham-chinchalkar/digital-marketing-pro` then `grok plugin install socialforge` (append `--trust` to skip the install confirmation) | `.grok-plugin/plugin.json` + `.grok-plugin/marketplace.json` ([Grok Build](https://docs.x.ai/build/features/skills-plugins-marketplaces) also reads the Claude Code manifests for compatibility; the native pair is the first-class lane) | Full skills support |
 
 **Why this works:** Agent Skills became an open standard in December 2025 (41+ agent products by June 2026). All 21 SKILL.md files in SocialForge are platform-portable as written.
 
-**Works on 35+ additional Agent Skills platforms** without per-platform manifests — Goose (Block), OpenHands, OpenCode (sst), Junie (JetBrains), Gemini CLI, Roo Code, Cline/Windsurf, Kiro, Amp, Letta, Mux, Factory, Workshop, Tabnine, Mistral Vibe, and more. Point any Agent-Skills-compatible client at `https://github.com/Schinchu/socialforge/tree/main/skills` and all 21 SocialForge skills are immediately discoverable.
+**Works on 35+ additional Agent Skills platforms** without per-platform manifests — Goose (Block), OpenHands, OpenCode (sst), Junie (JetBrains), Gemini CLI, Roo Code, Cline/Windsurf, Kiro, Amp, Letta, Mux, Factory, Workshop, Tabnine, Mistral Vibe, and more. Point any Agent-Skills-compatible client at `https://github.com/shubham-chinchalkar/socialforge/tree/main/skills` and all 21 SocialForge skills are immediately discoverable.
 
 ## Architecture
 
@@ -173,7 +173,7 @@ Product photos, headshots, screenshots — these are the brand’s real visual i
 >
 > The plugin IS installed (your SocialForge skills work); only the management command is unavailable. Fix:
 >
-> 1. **In the chat UI** — click the **Plugins** button at the bottom of the chat → **Manage plugins** → find SocialForge → look for Update / Refresh / Remove. If no Update button, **Remove** then **Add plugin** → re-install from `Schinchu/digital-marketing-pro`. The re-pull fetches the latest version.
+> 1. **In the chat UI** — click the **Plugins** button at the bottom of the chat → **Manage plugins** → find SocialForge → look for Update / Refresh / Remove. If no Update button, **Remove** then **Add plugin** → re-install from `shubham-chinchalkar/digital-marketing-pro`. The re-pull fetches the latest version.
 > 2. **For slash-command management** — switch to Claude Code (CLI or IDE) or Cowork. The plugin runs identically across every Anthropic surface; you're choosing where to type management commands.
 >
 > Once you're in Claude Code or Cowork, the rest of this section applies.
@@ -204,7 +204,7 @@ Open `/plugin`, go to the **Marketplaces** tab, find `schinchu-plugins`, and tog
 
 ## Installs in Cowork
 
-Cowork is the Anthropic Desktop computer-use product (macOS/Windows). It supports third-party plugins from custom marketplaces — same `/plugin marketplace add Schinchu/digital-marketing-pro` install pattern. Cowork has local filesystem access, so the full SocialForge pipeline including all 31 Python scripts (image generation, video generation, ffmpeg postprocessing, C2PA signing) runs natively. The only Cowork-specific limitation is **HTTP MCPs only** (no stdio/npx) — SocialForge's 12 catalog connectors are all HTTP and fully Cowork-compatible.
+Cowork is the Anthropic Desktop computer-use product (macOS/Windows). It supports third-party plugins from custom marketplaces — same `/plugin marketplace add shubham-chinchalkar/digital-marketing-pro` install pattern. Cowork has local filesystem access, so the full SocialForge pipeline including all 31 Python scripts (image generation, video generation, ffmpeg postprocessing, C2PA signing) runs natively. The only Cowork-specific limitation is **HTTP MCPs only** (no stdio/npx) — SocialForge's 12 catalog connectors are all HTTP and fully Cowork-compatible.
 
 ## Admin Setup (One-Time)
 
@@ -316,19 +316,19 @@ Older releases are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Credits
 
-Socialforge is an AGPL-3.0-licensed open-source project maintained by [@Schinchu](https://github.com/Schinchu), based on the original work of Indranil Banerjee (the original copyright notice is kept in the repository).
+Socialforge is an AGPL-3.0-licensed open-source project maintained by [@shubham-chinchalkar](https://github.com/shubham-chinchalkar), based on the original work of Indranil Banerjee (the original copyright notice is kept in the repository).
 
-- 💬 **Discussions:** [GitHub Discussions](https://github.com/Schinchu/socialforge/discussions)
-- 🐛 **Bug reports:** [GitHub Issues](https://github.com/Schinchu/socialforge/issues)
-- 🔒 **Security:** [Private Security Advisory](https://github.com/Schinchu/socialforge/security/advisories/new) (see [SECURITY.md](SECURITY.md))
+- 💬 **Discussions:** [GitHub Discussions](https://github.com/shubham-chinchalkar/socialforge/discussions)
+- 🐛 **Bug reports:** [GitHub Issues](https://github.com/shubham-chinchalkar/socialforge/issues)
+- 🔒 **Security:** [Private Security Advisory](https://github.com/shubham-chinchalkar/socialforge/security/advisories/new) (see [SECURITY.md](SECURITY.md))
 
-If it saves your team time, [⭐ star the repo](https://github.com/Schinchu/socialforge/stargazers).
+If it saves your team time, [⭐ star the repo](https://github.com/shubham-chinchalkar/socialforge/stargazers).
 
 ---
 
 ## Contributing
 
-PRs welcome — especially on the four creative modes, platform-specific copy adaptation rules, and AI image/video model integrations. See [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow, [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) for the PR checklist, and [TESTING-GUIDE.md](TESTING-GUIDE.md) for the test plan. All contributors are expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md). Security issues: use [Private Security Advisories](https://github.com/Schinchu/socialforge/security/advisories/new) per [SECURITY.md](SECURITY.md) — do not file public issues for vulnerabilities.
+PRs welcome — especially on the four creative modes, platform-specific copy adaptation rules, and AI image/video model integrations. See [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow, [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) for the PR checklist, and [TESTING-GUIDE.md](TESTING-GUIDE.md) for the test plan. All contributors are expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md). Security issues: use [Private Security Advisories](https://github.com/shubham-chinchalkar/socialforge/security/advisories/new) per [SECURITY.md](SECURITY.md) — do not file public issues for vulnerabilities.
 
 ---
 
@@ -338,12 +338,12 @@ Each project is fully standalone and keeps its own brand setup. Install any of t
 
 | Project | What it does |
 |---|---|
-| [Digital Marketing Pro](https://github.com/Schinchu/digital-marketing-pro) | End-to-end engagement methodology, strategy flow, agents and skills |
-| [ContentForge](https://github.com/Schinchu/contentforge) | Publication-ready content via a 10-phase pipeline, fact-checker, humanizer, `.docx` export with C2PA signing |
-| [SocialForge](https://github.com/Schinchu/socialforge) | Social media calendar with asset-first compositing, AI image and video, C2PA signing |
+| [Digital Marketing Pro](https://github.com/shubham-chinchalkar/digital-marketing-pro) | End-to-end engagement methodology, strategy flow, agents and skills |
+| [ContentForge](https://github.com/shubham-chinchalkar/contentforge) | Publication-ready content via a 10-phase pipeline, fact-checker, humanizer, `.docx` export with C2PA signing |
+| [SocialForge](https://github.com/shubham-chinchalkar/socialforge) | Social media calendar with asset-first compositing, AI image and video, C2PA signing |
 
 ```
-/plugin marketplace add Schinchu/digital-marketing-pro
+/plugin marketplace add shubham-chinchalkar/digital-marketing-pro
 /plugin install digital-marketing-pro@schinchu-plugins
 /plugin install contentforge@schinchu-plugins
 /plugin install socialforge@schinchu-plugins
@@ -357,4 +357,4 @@ AGPL-3.0 — see [LICENSE](LICENSE). Free to use commercially under the AGPL ter
 
 ---
 
-<sub>Made with care by [Schinchu](https://github.com/Schinchu) · AGPL-3.0-licensed · [⭐ Star the repo](https://github.com/Schinchu/socialforge) if it helps you</sub>
+<sub>Made with care by [shubham-chinchalkar](https://github.com/shubham-chinchalkar) · AGPL-3.0-licensed · [⭐ Star the repo](https://github.com/shubham-chinchalkar/socialforge) if it helps you</sub>

@@ -378,12 +378,12 @@ class TestDocsTellTheNewFacts(unittest.TestCase):
         self.assertIn("2.5", self.read("skills/c2pa-sign/SKILL.md"))
 
     def test_the_one_command_install_is_in_the_readme_and_the_user_guide(self):
-        line = "claude plugin install socialforge --marketplace Schinchu/digital-marketing-pro"
+        line = "claude plugin install socialforge --marketplace shubham-chinchalkar/digital-marketing-pro"
         for rel in ("README.md", "docs/USER-GUIDE.md"):
             with self.subTest(file=rel):
                 text = self.read(rel)
                 self.assertIn(line, text)
-                self.assertIn("/plugin marketplace add Schinchu/digital-marketing-pro", text)   # the older route stays
+                self.assertIn("/plugin marketplace add shubham-chinchalkar/digital-marketing-pro", text)   # the older route stays
 
 
 class TestPythonFloorWarning(unittest.TestCase):

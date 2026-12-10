@@ -22,7 +22,7 @@
 ## 2. Installation Tests
 
 ### Marketplace Install
-- [ ] `claude plugin marketplace add Schinchu/digital-marketing-pro` succeeds | No errors
+- [ ] `claude plugin marketplace add shubham-chinchalkar/digital-marketing-pro` succeeds | No errors
 - [ ] `claude plugin install socialforge@schinchu-plugins` succeeds | Plugin appears in installed list
 
 ### Local Install (from a clone)

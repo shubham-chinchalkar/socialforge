@@ -33,8 +33,8 @@ FILE_ALLOWLIST = {
 
 # A line mentioning a sibling is allowed only if it is clearly promo/infra:
 LINE_ALLOW_MARKERS = (
-    "github.com/Schinchu/",           # links to the maintainer's other repos
-    "Schinchu/digital-marketing-pro", # the marketplace this plugin installs from
+    "github.com/shubham-chinchalkar/",           # links to the maintainer's other repos
+    "shubham-chinchalkar/digital-marketing-pro", # the marketplace this plugin installs from
     "/plugin install",                # marketplace install commands
     "claude plugin install",
 )

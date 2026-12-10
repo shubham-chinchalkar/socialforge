@@ -2,7 +2,7 @@
 
 ## Our Pledge
 
-We — contributors and maintainers of SocialForge and the companion projects at [github.com/Schinchu](https://github.com/Schinchu) — pledge to make participation in our project a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socioeconomic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
+We — contributors and maintainers of SocialForge and the companion projects at [github.com/shubham-chinchalkar](https://github.com/shubham-chinchalkar) — pledge to make participation in our project a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socioeconomic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
 We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
 
@@ -28,11 +28,11 @@ Examples of unacceptable behavior:
 
 ## Scope
 
-This Code of Conduct applies within all community spaces (this repository, related repositories under github.com/Schinchu, Discussions, Issues, Pull Requests, social channels referencing the project), and also applies when an individual is officially representing the community in public spaces.
+This Code of Conduct applies within all community spaces (this repository, related repositories under github.com/shubham-chinchalkar, Discussions, Issues, Pull Requests, social channels referencing the project), and also applies when an individual is officially representing the community in public spaces.
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainer through the maintainer's GitHub profile (https://github.com/Schinchu) or via a private security advisory on this GitHub repository. All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainer through the maintainer's GitHub profile (https://github.com/shubham-chinchalkar) or via a private security advisory on this GitHub repository. All complaints will be reviewed and investigated promptly and fairly.
 
 Maintainers are obligated to respect the privacy and security of the reporter of any incident.
 

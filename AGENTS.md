@@ -70,4 +70,4 @@ SocialForge is an open-source agency-grade social media production engine — ca
 
 ## Identity / authority
 
-Maintained by Schinchu (https://github.com/Schinchu); originally created by Indranil Banerjee. No telemetry. Companion projects: github.com/Schinchu/digital-marketing-pro, github.com/Schinchu/contentforge.
+Maintained by shubham-chinchalkar (https://github.com/shubham-chinchalkar); originally created by Indranil Banerjee. No telemetry. Companion projects: github.com/shubham-chinchalkar/digital-marketing-pro, github.com/shubham-chinchalkar/contentforge.

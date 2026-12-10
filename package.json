@@ -1,16 +1,16 @@
 {
-  "name": "@Schinchu/socialforge",
+  "name": "@shubham-chinchalkar/socialforge",
   "version": "1.33.0",
   "description": "Open-source agency-grade social media production plugin — 21 skills, 18 commands, asset-first compositing, AI image + AI video, C2PA signing. Native on Claude Code, Cowork, Codex, Cursor, Copilot CLI, Antigravity, Hermes Agent, OpenClaw.",
   "license": "AGPL-3.0-only",
-  "homepage": "https://github.com/Schinchu/socialforge",
+  "homepage": "https://github.com/shubham-chinchalkar/socialforge",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Schinchu/socialforge.git"
+    "url": "https://github.com/shubham-chinchalkar/socialforge.git"
   },
   "author": {
-    "name": "Schinchu",
-    "url": "https://github.com/Schinchu"
+    "name": "shubham-chinchalkar",
+    "url": "https://github.com/shubham-chinchalkar"
   },
   "keywords": [
     "claude-code",

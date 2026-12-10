@@ -17,7 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `demo/run_demo.py`: an offline demo that adapts one post for five platforms (no network, no credentials) and `tests/test_demo.py` to keep it working.
 
 ### Changed
-- Links, credits and manifests now point to the Schinchu repositories only; the personal email, sponsor links and author banner were removed.
+- Links, credits and manifests now point to the shubham-chinchalkar repositories only; the personal email, sponsor links and author banner were removed.
 
 ---
 
@@ -324,7 +324,7 @@ Found by a freshness review on 2026-10-27, which read Google's model pages and S
   deployer duty in 50(4)) and records the grace period to 2 December 2026 for the 50(2) duty. C2PA wording follows spec 2.5
   (October 2026); the `c2pa.ai-disclosure` assertion is described as introduced in 2.4.
 - Install is one command on Claude Code 2.1.292 or newer: `claude plugin install socialforge --marketplace
-  Schinchu/digital-marketing-pro`; the two-step form stays for older versions and for use inside a session.
+  shubham-chinchalkar/digital-marketing-pro`; the two-step form stays for older versions and for use inside a session.
 - Python 3.10 reached end of life on 2026-10-01. `install_deps.py` and `credential_manager.py` now warn when run on it that
   SocialForge still runs on 3.10 and will move to 3.11 once Claude's Cowork environment does (it ran 3.10.12 when last checked),
   so no release is promised. Use 3.11 or newer where you can. Nothing stops working.
@@ -1005,7 +1005,7 @@ Tests: 260 → 262.
 - New `.grok-plugin/plugin.json` (mirrors the Claude manifest + the
   `"skills": "./skills/"` pointer Grok's loader uses) and
   `.grok-plugin/marketplace.json` (single-plugin marketplace source), so
-  `grok plugin install Schinchu/socialforge` works directly. Grok also
+  `grok plugin install shubham-chinchalkar/socialforge` works directly. Grok also
   reads the Claude Code manifests for compatibility
   ([Grok Build docs](https://docs.x.ai/build/features/skills-plugins-marketplaces));
   the native pair is the first-class lane.
@@ -1761,14 +1761,14 @@ Brings SocialForge into parity with DMP v3.13.0+ on cross-platform support. Ever
 
 - **`plugin.yaml`** at repo root with required fields (name, version, description, author, license, homepage). Zero env vars, zero global hooks.
 - **`__init__.py`** at repo root exposing `register(ctx)` that Hermes calls at plugin load. Walks the `skills/` directory and exposes all 16 SocialForge skills via `ctx.register_skill(name, path)`. Defensive coding throughout — stdlib only; if Hermes API differs from spec, the adapter logs and degrades gracefully instead of crashing. Includes an `audit()` introspection function for pre-install sanity checks.
-- Install command: `hermes plugins install Schinchu/socialforge`.
+- Install command: `hermes plugins install shubham-chinchalkar/socialforge`.
 - Spec source: https://hermes-agent.nousresearch.com/docs/guides/build-a-hermes-plugin
 - Targets Hermes Desktop v0.15.2 (public preview June 2 2026).
 
 ### Added — Native OpenClaw manifest
 
 - **`openclaw.plugin.json`** at repo root with required `id` + `configSchema`, optional `name`/`description`/`version`/`skills: ["./skills"]`. OpenClaw auto-detects our existing `.claude-plugin/plugin.json` as a Claude-compatible bundle fallback, but shipping the native manifest enables ClawHub marketplace eligibility + first-class discoverability.
-- Install command: `openclaw plugins install git:github.com/Schinchu/socialforge`.
+- Install command: `openclaw plugins install git:github.com/shubham-chinchalkar/socialforge`.
 - Spec source: https://docs.openclaw.ai/plugins/manifest
 
 ### Added — Test suite (0 → 23, all passing)
@@ -2057,7 +2057,7 @@ Honest position from v1.8.5 onwards: **Claude Code (CLI + IDE extensions) + Anth
 
 ### Added
 
-- **GitHub Copilot CLI compatibility — no new manifest needed.** Copilot CLI's plugin discovery explicitly accepts `.claude-plugin/plugin.json` as one of its manifest paths. SocialForge's existing Claude Code manifest is directly readable by Copilot CLI. Install: `copilot plugin install Schinchu/socialforge`. The MCP catalog (8 of 10 connectors — Gmail + Google Calendar are Anthropic-hosted), `hooks/hooks.json`, and SKILL.md auto-discovery all work natively. Credentials use shell env vars instead of `/sf:setup`.
+- **GitHub Copilot CLI compatibility — no new manifest needed.** Copilot CLI's plugin discovery explicitly accepts `.claude-plugin/plugin.json` as one of its manifest paths. SocialForge's existing Claude Code manifest is directly readable by Copilot CLI. Install: `copilot plugin install shubham-chinchalkar/socialforge`. The MCP catalog (8 of 10 connectors — Gmail + Google Calendar are Anthropic-hosted), `hooks/hooks.json`, and SKILL.md auto-discovery all work natively. Credentials use shell env vars instead of `/sf:setup`.
 - **`.antigravity/plugin.json`** — Experimental manifest for Google Antigravity 2.0 CLI (launched 19 May 2026, replacing Gemini CLI). Mirrors the Gemini-CLI-extensions format that Antigravity's `agy plugin import gemini` converter accepts. Includes `_status` field flagging the experimental nature.
 - **`docs/CROSS-PLATFORM-GUIDE.md` — expanded** to cover all 5 platforms with install commands, what works natively per platform, credential persistence per platform (Claude Code's `/sf:setup` is Claude-Code-specific; Codex uses its secret store; Cursor uses workspace env vars; Copilot CLI uses shell env vars; Antigravity uses its secret store), update commands per platform, and where to file platform-specific bugs.
 
@@ -2169,7 +2169,7 @@ The v1.5.1 manifest hardening introduced two fields that Claude Code's plugin sc
 
 #### Changes
 
-- **`repository` field**: converted from npm-shorthand object form (`{type: "git", url: "..."}`) to the string URL form Claude Code's plugin schema requires. New value: `"https://github.com/Schinchu/socialforge.git"`.
+- **`repository` field**: converted from npm-shorthand object form (`{type: "git", url: "..."}`) to the string URL form Claude Code's plugin schema requires. New value: `"https://github.com/shubham-chinchalkar/socialforge.git"`.
 - **`$schema` field removed**: Claude Code's plugin schema parser rejects this top-level key. Editor validation benefit isn't worth a broken install.
 
 Same fixes shipped same-day to ContentForge v3.9.2, digital-marketing-pro v3.2.1, and marketplace v2.8.0.

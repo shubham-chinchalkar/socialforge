@@ -1,8 +1,8 @@
 {
   "name": "socialforge",
   "owner": {
-    "name": "Schinchu",
-    "url": "https://github.com/Schinchu"
+    "name": "shubham-chinchalkar",
+    "url": "https://github.com/shubham-chinchalkar"
   },
   "description": "Marketplace source for the SocialForge social media engine plugin",
   "plugins": [
@@ -13,9 +13,9 @@
       "category": "marketing",
       "source": {
         "source": "url",
-        "url": "https://github.com/Schinchu/socialforge.git"
+        "url": "https://github.com/shubham-chinchalkar/socialforge.git"
       },
-      "homepage": "https://github.com/Schinchu/socialforge",
+      "homepage": "https://github.com/shubham-chinchalkar/socialforge",
       "keywords": [
         "social-media",
         "content-calendar",

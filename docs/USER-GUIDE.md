@@ -105,13 +105,13 @@ Check status anytime: `/socialforge:setup --status`
 Claude Code 2.1.292 or newer, one command in your terminal:
 
 ```
-claude plugin install socialforge --marketplace Schinchu/digital-marketing-pro
+claude plugin install socialforge --marketplace shubham-chinchalkar/digital-marketing-pro
 ```
 
 Older versions, or inside a session:
 
 ```
-/plugin marketplace add Schinchu/digital-marketing-pro
+/plugin marketplace add shubham-chinchalkar/digital-marketing-pro
 /plugin install socialforge@schinchu-plugins
 ```
 
@@ -120,7 +120,7 @@ Older versions, or inside a session:
 Clone the repository and load it from that folder:
 
 ```
-git clone https://github.com/Schinchu/socialforge
+git clone https://github.com/shubham-chinchalkar/socialforge
 claude --plugin-dir ./socialforge
 ```
 

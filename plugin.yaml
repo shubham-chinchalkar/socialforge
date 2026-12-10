@@ -9,7 +9,7 @@
 # Written for: Hermes Desktop v0.15.2 (June 2026 public preview); not re-tested on later Hermes releases
 #
 # Install for Hermes users:
-#   hermes plugins install Schinchu/socialforge
+#   hermes plugins install shubham-chinchalkar/socialforge
 
 name: socialforge
 version: 1.33.0
@@ -17,9 +17,9 @@ description: >-
   Open-source agency-grade social media production plugin. 21 skills, 18
   commands, asset-first compositing + AI image + AI video + C2PA signing
   (EU AI Act Article 50 ready). Now native on Hermes.
-author: Schinchu
+author: shubham-chinchalkar
 license: AGPL-3.0-only
-homepage: https://github.com/Schinchu/socialforge
+homepage: https://github.com/shubham-chinchalkar/socialforge
 
 provides_tools: []
 provides_hooks: []

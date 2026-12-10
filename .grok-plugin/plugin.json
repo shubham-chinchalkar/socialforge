@@ -3,11 +3,11 @@
   "version": "1.33.0",
   "description": "Open-source social media engine — 21 skills, asset-first compositing, AI image+video, 9-platform copy adaptation. Runs on Claude Code, Codex, Cursor, Antigravity.",
   "author": {
-    "name": "Schinchu",
-    "url": "https://github.com/Schinchu"
+    "name": "shubham-chinchalkar",
+    "url": "https://github.com/shubham-chinchalkar"
   },
-  "homepage": "https://github.com/Schinchu/socialforge",
-  "repository": "https://github.com/Schinchu/socialforge.git",
+  "homepage": "https://github.com/shubham-chinchalkar/socialforge",
+  "repository": "https://github.com/shubham-chinchalkar/socialforge.git",
   "license": "AGPL-3.0-only",
   "keywords": [
     "social-media",

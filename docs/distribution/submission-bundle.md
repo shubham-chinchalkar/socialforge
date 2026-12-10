@@ -6,7 +6,7 @@ Prepared 2026-08-16; checked again on 2026-10-27 against Anthropic's plugin pre-
 
 | Directory | Route | Status |
 |---|---|---|
-| Anthropic official plugin directory | [developer portal](https://claude.ai/directory/manage) ([how to publish](https://claude.com/docs/directory/publish); the old Console form is retired) | bundle ready: **[owner action]** Submit new → Plugin bundle → repository `Schinchu/socialforge`, plugin path empty (the plugin is the repository root), tracked branch `main`. One plugin per submission. |
+| Anthropic official plugin directory | [developer portal](https://claude.ai/directory/manage) ([how to publish](https://claude.com/docs/directory/publish); the old Console form is retired) | bundle ready: **[owner action]** Submit new → Plugin bundle → repository `shubham-chinchalkar/socialforge`, plugin path empty (the plugin is the repository root), tracked branch `main`. One plugin per submission. |
 | OpenAI universal Plugins Directory (ChatGPT + Codex) | [submission portal](https://developers.openai.com/plugins/deploy/submission) | bundle ready — **[owner action]** verified identity, then submit as **skills-only** |
 
 **Name (immutable once listed):** `socialforge`.
@@ -70,7 +70,7 @@ From the repository root, on Claude Code 2.1.308:
   strict status vocabulary, per-call cost tracking with live price lookups (no
   stored prices, ever), C2PA-aligned AI disclosure, and a delivery audit that
   re-checks every claim against the disk before the month ships.
-- **Homepage / repo:** https://github.com/Schinchu/socialforge
+- **Homepage / repo:** https://github.com/shubham-chinchalkar/socialforge
 - **License:** AGPL-3.0
 - **Policy note for reviewers:** nothing fails silently (structured failure
   records, exit codes proven by tests); no stored prices or hardcoded model ids

@@ -13,7 +13,7 @@ Thank you for your interest in contributing to SocialForge!
 
 ### Reporting Bugs
 
-1. Check existing [GitHub Issues](https://github.com/Schinchu/socialforge/issues) first
+1. Check existing [GitHub Issues](https://github.com/shubham-chinchalkar/socialforge/issues) first
 2. Create a new issue with:
    - **What happened** (actual behavior)
    - **What you expected** (expected behavior)
@@ -38,7 +38,7 @@ Thank you for your interest in contributing to SocialForge!
 ## Development Setup
 
 ```bash
-git clone https://github.com/Schinchu/socialforge.git
+git clone https://github.com/shubham-chinchalkar/socialforge.git
 cd socialforge
 python scripts/install_deps.py            # reports what is missing and prints the pinned commands
 python scripts/install_deps.py --install  # installs the pinned versions (the default groups)

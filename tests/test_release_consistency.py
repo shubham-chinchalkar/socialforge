@@ -79,7 +79,7 @@ class TestVersionConsistency(unittest.TestCase):
                          f".grok-plugin/marketplace.json v={entry['version']} "
                          f"!= canonical v={self.canonical}")
         self.assertEqual(entry["source"]["url"],
-                         "https://github.com/Schinchu/socialforge.git",
+                         "https://github.com/shubham-chinchalkar/socialforge.git",
                          "Grok marketplace source must point at this repo")
 
     def test_hermes_plugin_yaml_matches_canonical_version(self):
@@ -219,16 +219,16 @@ class TestInstallCommandCoverage(unittest.TestCase):
         self.assertIn("agy plugin install", self.text)
 
     def test_hermes_install_command_present(self):
-        self.assertIn("hermes plugins install Schinchu/socialforge", self.text)
+        self.assertIn("hermes plugins install shubham-chinchalkar/socialforge", self.text)
 
     def test_openclaw_install_command_present(self):
         self.assertIn(
-            "openclaw plugins install git:github.com/Schinchu/socialforge",
+            "openclaw plugins install git:github.com/shubham-chinchalkar/socialforge",
             self.text,
         )
 
     def test_grok_install_command_present(self):
-        self.assertIn("grok plugin install Schinchu/socialforge", self.text)
+        self.assertIn("grok plugin install shubham-chinchalkar/socialforge", self.text)
 
 
 class TestCriticalReadmeSections(unittest.TestCase):

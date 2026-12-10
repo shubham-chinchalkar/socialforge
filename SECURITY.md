@@ -16,9 +16,9 @@ The latest minor release of SocialForge receives security fixes. Older minor ver
 
 ### How to report
 
-Use GitHub's [Private Security Advisory](https://github.com/Schinchu/socialforge/security/advisories/new) feature to report privately. The maintainer will be notified directly and can collaborate with you on a fix before disclosure.
+Use GitHub's [Private Security Advisory](https://github.com/shubham-chinchalkar/socialforge/security/advisories/new) feature to report privately. The maintainer will be notified directly and can collaborate with you on a fix before disclosure.
 
-If you cannot use Private Security Advisories, open a draft security advisory on the Schinchu/socialforge repository, or contact the maintainer through the profile at https://github.com/Schinchu, with the subject line `[SF Security]`.
+If you cannot use Private Security Advisories, open a draft security advisory on the shubham-chinchalkar/socialforge repository, or contact the maintainer through the profile at https://github.com/shubham-chinchalkar, with the subject line `[SF Security]`.
 
 ### What to include
 
