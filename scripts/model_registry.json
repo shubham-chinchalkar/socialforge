@@ -1,8 +1,8 @@
 {
   "$comment": "Model registry for SocialForge. This is a distributed copy — curation happens upstream and the refreshed file is copied into this repo, so edit it here only to correct a SocialForge-specific error. The resolver (resolve_model.py) consults this registry to map human-readable aliases to concrete model IDs and to warn when a deprecated or retired model is being used. Run scripts/refresh_models.py to check this copy for drift against the live provider APIs.",
   "schema_version": "1.0",
-  "last_updated": "2026-12-01",
-  "last_updated_by": "Anthropic models overview and model deprecations read 2026-12-01: Claude Fable 5.2 and Mythos 5.2 added (launched 2026-11-09), Fable 5.1 no longer current. Earlier the same day: vendor pages read 2026-12-01 (Anthropic model deprecations, OpenAI deprecations and models, Vertex AI model versions): Sonnet 4.5 retired, Opus 4.5 deprecated (retires 2027-01-22), Haiku 4.5 re-checked, Veo 3.1 retirement moved to 2027-05-04 or later, gpt-image-1.5 and gpt-image-1-mini retired, gpt-image-2 deprecated, the gpt-image-2.6 pair added (DMP 3.43.0)",
+  "last_updated": "2026-12-15",
+  "last_updated_by": "OpenAI deprecations and models pages read 2026-12-15: gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro shut down 2026-12-11 and marked retired; replacements repointed to gpt-6.2-sol, gpt-6.1-terra and gpt-6-luna; gpt-6.2-sol added. Anthropic models overview and model deprecations read 2026-12-01: Claude Fable 5.2 and Mythos 5.2 added (launched 2026-11-09), Fable 5.1 no longer current. Earlier the same day: vendor pages read 2026-12-01 (Anthropic model deprecations, OpenAI deprecations and models, Vertex AI model versions): Sonnet 4.5 retired, Opus 4.5 deprecated (retires 2027-01-22), Haiku 4.5 re-checked, Veo 3.1 retirement moved to 2027-05-04 or later, gpt-image-1.5 and gpt-image-1-mini retired, gpt-image-2 deprecated, the gpt-image-2.6 pair added (DMP 3.43.0)",
   "next_review_due": "2027-01-15",
   "stewardship_policy": "Re-validate at least quarterly OR whenever a script call returns a 404 / deprecation warning. Frontier model landscape shifts every ~6 weeks; treat any entry older than 3 months as suspect. Verify the next time `refresh_models.py` reports drift, or before any new feature ship.",
   "param_compatibility_notes": {
@@ -284,67 +284,67 @@
       "vendor": "openai",
       "family": "gpt",
       "display_name": "GPT-5",
-      "status": "deprecated",
+      "status": "retired",
       "released": "2025-08",
       "deprecation_date": "2026-06-11",
       "shutdown_date": "2026-12-11",
-      "replacement_id": "gpt-5.6-sol",
-      "notes": "Shutdown 2026-12-11. Replacement gpt-5.6-sol. Source: https://developers.openai.com/api/docs/deprecations"
+      "replacement_id": "gpt-6.2-sol",
+      "notes": "Retired 2026-12-11 (deprecated 2026-06-11). Replacement gpt-6.2-sol. Source: https://developers.openai.com/api/docs/deprecations, read 2026-12-15."
     },
     {
       "id": "gpt-5-mini",
       "vendor": "openai",
       "family": "gpt",
       "display_name": "GPT-5 mini",
-      "status": "deprecated",
+      "status": "retired",
       "deprecation_date": "2026-06-11",
       "shutdown_date": "2026-12-11",
-      "replacement_id": "gpt-5.6-terra",
-      "notes": "Shutdown 2026-12-11. Replacement gpt-5.6-terra. Source: https://developers.openai.com/api/docs/deprecations"
+      "replacement_id": "gpt-6.1-terra",
+      "notes": "Retired 2026-12-11 (deprecated 2026-06-11). Replacement gpt-6.1-terra. Source: https://developers.openai.com/api/docs/deprecations, read 2026-12-15."
     },
     {
       "id": "gpt-5-nano",
       "vendor": "openai",
       "family": "gpt",
       "display_name": "GPT-5 nano",
-      "status": "deprecated",
+      "status": "retired",
       "deprecation_date": "2026-06-11",
       "shutdown_date": "2026-12-11",
-      "replacement_id": "gpt-5.6-luna",
-      "notes": "Shutdown 2026-12-11. Replacement gpt-5.6-luna. Source: https://developers.openai.com/api/docs/deprecations"
+      "replacement_id": "gpt-6-luna",
+      "notes": "Retired 2026-12-11 (deprecated 2026-06-11). Replacement gpt-6-luna. Source: https://developers.openai.com/api/docs/deprecations, read 2026-12-15."
     },
     {
       "id": "gpt-5-pro",
       "vendor": "openai",
       "family": "gpt",
       "display_name": "GPT-5 Pro",
-      "status": "deprecated",
+      "status": "retired",
       "deprecation_date": "2026-06-11",
       "shutdown_date": "2026-12-11",
-      "replacement_id": "gpt-5.6-sol",
-      "notes": "Shutdown 2026-12-11. Replacement gpt-5.6-sol (reasoning.mode: pro). Source: https://developers.openai.com/api/docs/deprecations"
+      "replacement_id": "gpt-6.2-sol",
+      "notes": "Retired 2026-12-11 (deprecated 2026-06-11). Replacement gpt-6.2-sol. Source: https://developers.openai.com/api/docs/deprecations, read 2026-12-15."
     },
     {
       "id": "o3-2025-04-16",
       "vendor": "openai",
       "family": "openai-o",
       "display_name": "OpenAI o3",
-      "status": "deprecated",
+      "status": "retired",
       "deprecation_date": "2026-06-11",
       "shutdown_date": "2026-12-11",
-      "replacement_id": "gpt-5.6-sol",
-      "notes": "Shutdown 2026-12-11. Replacement gpt-5.6-sol. Source: https://developers.openai.com/api/docs/deprecations"
+      "replacement_id": "gpt-6.2-sol",
+      "notes": "Retired 2026-12-11 (deprecated 2026-06-11). Replacement gpt-6.2-sol. Source: https://developers.openai.com/api/docs/deprecations, read 2026-12-15."
     },
     {
       "id": "o3-pro-2025-06-10",
       "vendor": "openai",
       "family": "openai-o",
       "display_name": "OpenAI o3-pro",
-      "status": "deprecated",
+      "status": "retired",
       "deprecation_date": "2026-06-11",
       "shutdown_date": "2026-12-11",
-      "replacement_id": "gpt-5.6-sol",
-      "notes": "Shutdown 2026-12-11. Replacement gpt-5.6-sol (reasoning.mode: pro). Source: https://developers.openai.com/api/docs/deprecations"
+      "replacement_id": "gpt-6.2-sol",
+      "notes": "Retired 2026-12-11 (deprecated 2026-06-11). Replacement gpt-6.2-sol. Source: https://developers.openai.com/api/docs/deprecations, read 2026-12-15."
     },
     {
       "id": "gpt-4o-2024-05-13",
@@ -931,6 +931,27 @@
       ],
       "api_endpoint": "https://api.openai.com/v1/chat/completions",
       "notes": "Featured balanced model on the OpenAI models page (read 2026-10-27): 1.05M context, knowledge cutoff 2026-04-30. gpt-6-sol, which the deprecations page names as the replacement for gpt-5.1 and gpt-5.3-codex, is the older Sol model; it has its own model page (read 2026-10-27) and its own entry here.",
+      "docs_url": "https://developers.openai.com/api/docs/models"
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "vendor": "openai",
+      "family": "gpt",
+      "display_name": "GPT-6.2 Sol",
+      "tier": "balanced",
+      "modality": [
+        "text",
+        "vision"
+      ],
+      "status": "current",
+      "context_window": 1050000,
+      "best_for": [
+        "everyday work",
+        "coding",
+        "agents at scale"
+      ],
+      "api_endpoint": "https://api.openai.com/v1/responses",
+      "notes": "Listed under Flagship models on the OpenAI models page (read 2026-12-15) as the go-to model for everyday work, coding and agents: 1.05M context, 128K max output, knowledge cutoff 2026-06-01. Named by the deprecations page as the replacement for gpt-5, gpt-5-pro, o3, o3-pro, gpt-5.1 and gpt-5.3-codex. Release month not shown on the page (left out).",
       "docs_url": "https://developers.openai.com/api/docs/models"
     },
     {

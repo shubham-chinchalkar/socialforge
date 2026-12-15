@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Model registry mirrored from Digital Marketing Pro (OpenAI pages read 2026-12-15): six OpenAI models retired on 2026-12-11, gpt-6.2-sol added.
+
 ### Fixed
 - Provider downloads (`scripts/provider_failures.py::download_https`) had no timeout and no size limit, so a stalled or hostile provider URL could hang a run or fill the disk. They now time out after 120 s, stop at 2 GB, refuse a redirect to a non-https address, and remove a partly written file on any failure.
 - Removed two unused imports (`generate_video.py`, `index_assets.py`).
